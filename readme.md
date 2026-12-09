@@ -1,48 +1,62 @@
 <h1 align="center">Hi there 👋, I'm Gilang Aryo Pamungkas</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=500&lines=Software+Engineer+%F0%9F%92%BB;Coffee+Lover+%E2%98%95%EF%B8%8F;Open+Source+Contributor+%F0%9F%92%96;Building+cool+things+with+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Software+Engineer;Building+AI-driven+solutions;Coffee+Lover;Open+Source+Contributor" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/gilangaryo">LinkedIn</a> ·
+  <a href="mailto:gilang91668@gmail.com">Email</a>
 </p>
 
 ---
 
 ### 🔍 About Me
 
-- 🚀 Passionate about building impactful tech & AI-driven solutions  
-- ☕ Loves coffee, especially when coding at night
-- 💡 Exploring new things: `Next.js`, `Express`, `Golang`, and `PostgreSQL`
+- Passionate about building impactful tech & AI-driven solutions
+- Working across web backends and computer vision (YOLOv8)
+- Currently exploring **Next.js**, **Express**, **Golang**, and **PostgreSQL**
+- Fueled by coffee, especially on late-night coding sessions
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-333333?style=flat&logo=express)
-![Next.js](https://img.shields.io/badge/-Next.js-333333?style=flat&logo=next.js)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![YOLOv8](https://img.shields.io/badge/-YOLOv8-333333?style=flat&logo=openai)
-![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
+- **Languages:** JavaScript, Go, Python
+- **Backend & Web:** Node.js, Express, Next.js
+- **Databases:** PostgreSQL, MySQL
+- **AI / Computer Vision:** YOLOv8
+- **Tools:** Docker, Git
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gilangaryo&show_icons=true&theme=tokyonight" alt="Gilang's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gilangaryo&theme=tokyonight" alt="Gilang's GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gilangaryo&theme=tokyonight&hide_border=true&count_private=true" alt="Gilang's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gilangaryo&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
 </p>
-
----
-
-### 📫 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/gilangaryo"><img src="https://img.shields.io/badge/LinkedIn-GilangAryo-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:gilang91668@gmail.com"><img src="https://img.shields.io/badge/Email-gilang91668@gmail.com-red?style=flat&logo=gmail" /></a>
-  <a href="https://gilangaryo.dev"><img src="https://img.shields.io/badge/Website-gilangaryo.dev-4E69C8?style=flat&logo=google-chrome"  /></a>
+  <img src="https://streak-stats.demolab.com/?user=gilangaryo&theme=tokyonight&hide_border=true" alt="Gilang's GitHub Streak" />
 </p>
 
 ---
 
+### 📊 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gilangaryo&theme=tokyo-night&hide_border=true&area=true" alt="Gilang's Contribution Graph" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangaryo/gilangaryo/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gilangaryo/gilangaryo/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/gilangaryo/gilangaryo/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
