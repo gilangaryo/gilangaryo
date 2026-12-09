@@ -32,7 +32,7 @@ jobs:
         with:
           card: stats
           options: username=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&show_icons=true
-          path: dist/stats.svg
+          path: cards/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top languages card
@@ -40,13 +40,16 @@ jobs:
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&langs_count=6
-          path: dist/top-langs.svg
+          path: cards/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate contribution graph
-        run: node .github/scripts/activity-graph.mjs ${{ github.repository_owner }} dist/activity-graph.svg
+        run: node .github/scripts/activity-graph.mjs ${{ github.repository_owner }} cards/activity-graph.svg
         env:
           GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN }}
+
+      - name: Collect cards
+        run: sudo cp cards/*.svg dist/
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
